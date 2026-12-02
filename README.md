@@ -66,9 +66,3 @@ TRINETRA_APP/
    python backend/main.py
    ```
    *(Note: Large raw training CSVs and >100 MB model binaries are excluded via `.gitignore` and hosted externally on Google Drive.)*
-
----
-
-## Team & Credits
-* **Developers:** Yashi Sharma, Harini S, O R Vyshnavi, Pallavi N (Dept. of Industrial IoT, MVJ College of Engineering)
-* **Project Guide:** Prof. Varsha P Hotur, Assistant Professor, Dept. of IIOT
