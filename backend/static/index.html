@@ -1,0 +1,470 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="TRINETRA-MI: Multi-layer intelligent threat analysis for suspicious emails, messages, QR codes and URLs.">
+    <title>TRINETRA-MI | Intelligent Threat Analysis</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="/static/script.js" defer></script>
+</head>
+
+<body>
+    <header class="navbar">
+        <a href="#home" class="brand">
+            <span class="brand-symbol">T</span>
+            <span class="brand-name">TRINETRA<span class="brand-accent">-MI</span>
+                <small>INTELLIGENT THREAT ANALYSIS</small>
+            </span>
+        </a>
+
+        <button class="menu-toggle" id="menu-toggle"
+                aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+        <nav class="nav-links" id="nav-links">
+            <a href="#home">Home</a>
+            <a href="#features">Features</a>
+            <a href="#analyze">Analyze Content</a>
+            <a href="#how-it-works">How It Works</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <a href="#analyze" class="nav-button">Start Analysis <span>↗</span></a>
+    </header>
+
+    <main>
+        <!-- HERO SECTION -->
+        <section class="hero section-wrap" id="home">
+            <div class="hero-content">
+                <div class="eyebrow">
+                    <span class="status-dot"></span>
+                    MULTI-LAYER SCAM & PHISHING DETECTION
+                </div>
+
+                <h1>See beyond the link.<br>
+                    <span class="gradient-text">Detect before the risk.</span>
+                </h1>
+
+                <p class="hero-description">
+                    One intelligent platform to examine suspicious emails,
+                    SMS messages, screenshots, QR codes and URLs — helping
+                    you identify potential digital threats before you trust them.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#analyze" class="button button-primary">
+                        Analyze Content <span>→</span>
+                    </a>
+                    <a href="#features" class="button button-secondary">
+                        Explore Features
+                    </a>
+                </div>
+
+                <div class="hero-points">
+                    <span>✓ Multiple input types</span>
+                    <span>✓ ML-based URL analysis</span>
+                    <span>✓ Risk assessment</span>
+                </div>
+            </div>
+
+            <div class="hero-visual" aria-label="TRINETRA security illustration">
+                <div class="visual-glow"></div>
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+
+                <div class="security-card">
+                    <div class="security-card-top">
+                        <div class="shield-icon">⬡</div>
+                        <div>
+                            <span class="mini-label">TRINETRA SECURITY</span>
+                            <h3>Multi-layer protection</h3>
+                        </div>
+                        <span class="live-pill"><i></i> READY</span>
+                    </div>
+
+                    <div class="shield-illustration">
+                        <div class="shield-ring ring-one"></div>
+                        <div class="shield-ring ring-two"></div>
+                        <div class="shield-core">
+                            <svg viewBox="0 0 100 100" role="img"
+                                 aria-label="Security shield">
+                                <path d="M50 9 L81 21 V46 C81 67 67 83 50 92
+                                         C33 83 19 67 19 46 V21 Z"
+                                      fill="#e7f6f5" stroke="#159e9a"
+                                      stroke-width="3"/>
+                                <path d="M35 49 L45 59 L66 37"
+                                      fill="none" stroke="#087d79"
+                                      stroke-width="6" stroke-linecap="round"
+                                      stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <span class="floating-chip chip-top">URL Analysis</span>
+                        <span class="floating-chip chip-bottom">Risk Assessment</span>
+                    </div>
+
+                    <div class="visual-divider"></div>
+                    <div class="visual-feature">
+                        <span class="feature-check">✓</span>
+                        <div>
+                            <strong>THREAT INTELLIGENCE</strong>
+                            <small>Look closer. Stay safer.</small>
+                        </div>
+                        <span class="feature-arrow">↗</span>
+                    </div>
+                </div>
+
+                <div class="floating-note note-left">
+                    <span class="note-icon">⌁</span>
+                    <div>
+                        <strong>URL Analysis</strong>
+                        <small>Inspect suspicious links</small>
+                    </div>
+                </div>
+
+                <div class="floating-note note-right">
+                    <span class="note-icon note-teal">✓</span>
+                    <div>
+                        <strong>Risk Awareness</strong>
+                        <small>Understand potential threats</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TRUST STRIP -->
+        <section class="trust-strip">
+            <div class="trust-item"><span>01</span> Input Analysis</div>
+            <div class="trust-separator"></div>
+            <div class="trust-item"><span>02</span> Threat Detection</div>
+            <div class="trust-separator"></div>
+            <div class="trust-item"><span>03</span> Risk Assessment</div>
+            <div class="trust-separator"></div>
+            <div class="trust-item"><span>04</span> Final Result</div>
+        </section>
+
+        <!-- FEATURES -->
+        <section class="section-wrap features-section" id="features">
+            <div class="section-heading">
+                <span class="section-label">YOUR SECURITY STARTS HERE</span>
+                <h2>What would you like to analyze?</h2>
+                <p>Choose the type of content you want TRINETRA-MI to examine.</p>
+            </div>
+
+            <div class="feature-grid">
+                <article class="feature-card qr-card">
+                    <div class="card-top">
+                        <div class="card-icon">▦</div>
+                        <span class="card-number">01 / QR CODE</span>
+                    </div>
+                    <h3>QR Code Analysis</h3>
+                    <p>Decode QR-code images and analyze extracted URLs, including redirection behaviour where supported.</p>
+                    <a href="#qr-tool" class="text-link">Analyze QR Code <span>→</span></a>
+                </article>
+
+                <article class="feature-card url-card">
+                    <div class="card-top">
+                        <div class="card-icon">↗</div>
+                        <span class="card-number">02 / URL ANALYSIS</span>
+                    </div>
+                    <h3>Combined URL Analysis</h3>
+                    <p>Inspect URLs using the trained model, redirection analysis and URL-obfuscation indicators.</p>
+                    <a href="#url-tool" class="text-link">Analyze URL <span>→</span></a>
+                </article>
+
+                <article class="feature-card sms-card">
+                    <div class="card-top">
+                        <div class="card-icon">▤</div>
+                        <span class="card-number">03 / SMS + OCR</span>
+                    </div>
+                    <h3>SMS & OCR Analysis</h3>
+                    <p>Analyze pasted message text or extract text from an SMS screenshot and inspect suspicious content.</p>
+                    <a href="#sms-tool" class="text-link">Analyze Screenshot <span>→</span></a>
+                </article>
+
+                <article class="feature-card email-card">
+                    <div class="card-top">
+                        <div class="card-icon">✉</div>
+                        <span class="card-number">04 / EMAIL</span>
+                    </div>
+                    <h3>Email Analysis</h3>
+                    <p>Examine email text for suspicious language, phishing indicators and potentially harmful links.</p>
+                    <a href="#email-tool" class="text-link">Analyze Email <span>→</span></a>
+                </article>
+            </div>
+        </section>
+
+        <!-- ANALYSIS CENTRE -->
+        <section class="analysis-section" id="analyze">
+            <div class="section-wrap">
+                <div class="section-heading">
+                    <span class="section-label">TRINETRA ANALYSIS CENTRE</span>
+                    <h2>Analyze your <span class="gradient-text">content</span></h2>
+                    <p>Paste your content or select a specific analysis pathway below.</p>
+                </div>
+
+                <!-- SMART INPUT DETECTION -->
+                <div class="unified-panel">
+                    <div class="panel-heading">
+                        <div class="panel-icon">⌕</div>
+                        <div>
+                            <h3>Smart Input Detection</h3>
+                            <p>Type or paste an email, URL, or text to identify its input type.</p>
+                        </div>
+                    </div>
+
+                    <form id="unified-form">
+                        <label for="unified-input">Enter your content</label>
+                        <textarea id="unified-input" maxlength="10000"
+                            placeholder="Paste an email, URL, SMS or message here..."
+                            required></textarea>
+                        <div class="input-actions">
+                            <span id="input-counter">0 / 10000 characters</span>
+                            <button class="button button-primary" type="submit">
+                                Identify Input Type →
+                            </button>
+                        </div>
+                    </form>
+
+                    <div id="input-type-result" class="result-panel" hidden
+                         aria-live="polite">
+                        <span class="result-kicker">DETECTED INPUT TYPE</span>
+                        <h3 id="detected-type"></h3>
+                        <p id="detected-description"></p>
+                        <button id="continue-analysis" class="button button-secondary"
+                                type="button">Continue to matching tool ↓</button>
+                    </div>
+                </div>
+
+                <!-- ANALYSIS TOOLS: ORDER PRESERVED AS REQUESTED -->
+                <div class="tools-grid">
+
+                    <!-- 1. QR CODE ANALYSIS -->
+                    <article class="tool-panel" id="qr-tool">
+                        <div class="tool-heading">
+                            <div class="tool-icon qr-icon">▦</div>
+                            <div>
+                                <h3>QR Code Analysis</h3>
+                                <p>Upload an image containing a QR code.</p>
+                            </div>
+                        </div>
+
+                        <form id="qr-form" class="analysis-form">
+                            <label for="qr-image">QR-code image</label>
+                            <input id="qr-image" type="file"
+                                   accept="image/png,image/jpeg,image/webp" required>
+                            <p class="field-hint">
+                                Upload a clear image of the QR code.
+                                If it contains a URL, TRINETRA-MI will also attempt
+                                URL and redirection analysis where supported.
+                            </p>
+                            <button class="button button-primary button-full" type="submit">
+                                Analyze QR Code →
+                            </button>
+                        </form>
+
+                        <div class="tool-response qr-result-wrapper"
+                             id="qr-response" hidden aria-live="polite"></div>
+                    </article>
+
+                    <!-- 2. COMBINED URL, REDIRECTION AND OBFUSCATION ANALYSIS -->
+                    <article class="tool-panel url-analysis-panel" id="url-tool">
+                        <div class="tool-heading">
+                            <div class="tool-icon url-icon">↗</div>
+                            <div>
+                                <h3>Combined URL Analysis</h3>
+                                <p>
+                                    Analyze URL characteristics using the trained
+                                    model, inspect redirection behaviour and review
+                                    possible URL-obfuscation indicators.
+                                </p>
+                            </div>
+                        </div>
+
+                        <form id="url-form" class="analysis-form">
+                            <label for="website-url">Website URL</label>
+                            <input id="website-url" type="url"
+                                   placeholder="https://example.com"
+                                   maxlength="4096" autocomplete="url" required>
+                            <p class="field-hint">
+                                The combined analysis checks the URL and attempts
+                                redirection analysis where supported. Do not enter
+                                passwords or other sensitive information.
+                            </p>
+                            <button class="button button-primary button-full" type="submit">
+                                Analyze URL & Redirection →
+                            </button>
+                        </form>
+
+                        <div class="tool-response" id="url-response"
+                             hidden aria-live="polite"></div>
+                    </article>
+
+                    <!-- 3. SMS / OCR ANALYSIS -->
+                    <article class="tool-panel full-width-tool" id="sms-tool">
+                        <div class="tool-heading">
+                            <div class="tool-icon sms-icon">▤</div>
+                            <div>
+                                <h3>SMS / OCR Analysis</h3>
+                                <p>Upload a screenshot of a message to extract and analyze its text.</p>
+                            </div>
+                        </div>
+
+                        <div class="sms-analysis-options">
+                            <form id="sms-text-form" class="analysis-form">
+                                <label for="sms-content">SMS or message text</label>
+                                <textarea id="sms-content" maxlength="10000"
+                                    placeholder="Paste the SMS or suspicious message here..."
+                                    required></textarea>
+                                <button class="button button-primary button-full" type="submit">
+                                    Analyze Message Text →
+                                </button>
+                                <div class="tool-response" id="sms-text-response"
+                                     hidden aria-live="polite"></div>
+                            </form>
+
+                            <div class="sms-option-divider" aria-hidden="true">
+                                <span>OR</span>
+                            </div>
+
+                            <form id="sms-form" class="analysis-form">
+                                <label for="sms-image">SMS screenshot</label>
+                                <input id="sms-image" type="file"
+                                       accept="image/png,image/jpeg,image/webp" required>
+                                <p class="field-hint">
+                                    Upload a clear PNG, JPG or WEBP screenshot.
+                                    Text will be extracted using OCR before analysis.
+                                </p>
+                                <button class="button button-primary button-full" type="submit">
+                                    Analyze Screenshot →
+                                </button>
+                            </form>
+                        </div>
+
+                        <div class="tool-response" id="sms-response"
+                             hidden aria-live="polite"></div>
+                    </article>
+
+                    <!-- 4. EMAIL ANALYSIS -->
+                    <article class="tool-panel full-width-tool" id="email-tool">
+                        <div class="tool-heading">
+                            <div class="tool-icon email-icon">✉</div>
+                            <div>
+                                <h3>Email Content Analysis</h3>
+                                <p>Enter the email text you want to examine.</p>
+                            </div>
+                        </div>
+
+                        <form id="email-form" class="analysis-form">
+                            <label for="email-content">Email content</label>
+                            <textarea id="email-content" maxlength="20000"
+                                placeholder="Paste the email content here..."
+                                required></textarea>
+                            <button class="button button-primary button-full" type="submit">
+                                Analyze Email →
+                            </button>
+                        </form>
+
+                        <div class="tool-response" id="email-response"
+                             hidden aria-live="polite"></div>
+                    </article>
+
+                </div>
+
+                <p class="privacy-note">
+                    <span>ⓘ</span> Submit only content you are permitted to analyze.
+                    Avoid sharing personal information or confidential messages.
+                </p>
+            </div>
+        </section>
+
+        <!-- HOW IT WORKS -->
+        <section class="section-wrap workflow-section" id="how-it-works">
+            <div class="section-heading">
+                <span class="section-label">HOW IT WORKS</span>
+                <h2>Four inputs. <span class="gradient-text">One intelligent system.</span></h2>
+                <p>TRINETRA-MI brings multiple analysis pathways together.</p>
+            </div>
+
+            <div class="workflow-grid">
+                <article class="workflow-step">
+                    <span class="step-number">01</span>
+                    <div class="workflow-icon">↥</div>
+                    <h3>Input</h3>
+                    <p>Submit a URL, QR code, email text or SMS screenshot.</p>
+                </article>
+
+                <article class="workflow-step">
+                    <span class="step-number">02</span>
+                    <div class="workflow-icon">⌕</div>
+                    <h3>Extract & Analyze</h3>
+                    <p>Decode QR codes, extract image text and inspect URLs.</p>
+                </article>
+
+                <article class="workflow-step">
+                    <span class="step-number">03</span>
+                    <div class="workflow-icon">◈</div>
+                    <h3>Assess Risk</h3>
+                    <p>Use the relevant detection model and available indicators.</p>
+                </article>
+
+                <article class="workflow-step">
+                    <span class="step-number">04</span>
+                    <div class="workflow-icon">✓</div>
+                    <h3>Review Result</h3>
+                    <p>Present the available prediction, risk information and reasons.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="about-section" id="about">
+            <div class="section-wrap about-layout">
+                <div>
+                    <span class="section-label">ABOUT THE PROJECT</span>
+                    <h2>One platform.<br><span class="gradient-text">Multiple layers of analysis.</span></h2>
+                </div>
+
+                <div class="about-copy">
+                    <p>
+                        TRINETRA-MI (Tri-Layer Intelligent Network Engine for Threat
+                        Recognition & Analysis using ML) is a multi-input scam and
+                        phishing detection project. It aims to help users examine
+                        suspicious digital content through machine-learning-assisted
+                        URL analysis, QR decoding and email or SMS analysis.
+                    </p>
+
+                    <div class="about-callout">
+                        <strong>Important security note</strong>
+                        <p>
+                            TRINETRA-MI provides an assessment based on its available
+                            analysis methods. Results are not a guarantee that a link
+                            or message is safe. Avoid entering passwords or sensitive
+                            details on untrusted websites.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="section-wrap footer-inner">
+            <a href="#home" class="brand footer-brand">
+                <span class="brand-symbol">T</span>
+                <span class="brand-name">TRINETRA<span class="brand-accent">-MI</span>
+                    <small>INTELLIGENT THREAT ANALYSIS</small>
+                </span>
+            </a>
+
+            <p>Three Eyes Watching Every Link.</p>
+            <span class="footer-caption">
+                Machine-learning-assisted scam and phishing analysis
+            </span>
+        </div>
+    </footer>
+</body>
+</html>

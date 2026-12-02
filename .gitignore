@@ -1,0 +1,22 @@
+# Mac & Python environment clutter (saves 1.2 GB)
+.DS_Store
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.backup
+tempCodeRunnerFile.py
+
+# Heavy raw datasets (>5 MB)
+backend/data/master_dataset.csv
+backend/data/dataset2_MAIN.csv
+backend/data/urldata.csv
+backend/data/email/train.csv
+backend/data/email/valid.xlsx
+backend/data/qr/qr_images.zip
+backend/data/qr/qr_matrices.zip
+backend/polymorphism/*.csv
+
+# Heavy model artifacts (>5 MB)
+backend/models/hybrid_redirection_model.pkl
+backend/polymorphism/xgb_polymorphic_model.pkl
